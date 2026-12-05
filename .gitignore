@@ -7,3 +7,8 @@ __pycache__/
 frontend/static/uploads/*
 !frontend/static/uploads/.gitkeep
 backend/yolov8s.pt
+
+.env
+__pycache__/
+*.pyc
+frontend/static/uploads/*
